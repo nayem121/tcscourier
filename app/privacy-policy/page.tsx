@@ -5,7 +5,8 @@ import Link from "next/link"
 
 export const metadata = {
   title: "Privacy Policy - TCS Tracking - TCS Express App",
-  description: "Privacy policy for the TCS Tracking - TCS Express mobile application developed by Youth Empowerment Center.",
+  description:
+    "Privacy policy for the TCS Tracking - TCS Express mobile application (com.nuc.tcs) developed by Youth Empowerment Centre.",
 }
 
 export default function PrivacyPolicyPage() {
@@ -34,152 +35,125 @@ export default function PrivacyPolicyPage() {
         <Card className="max-w-4xl mx-auto">
           <CardHeader className="text-center">
             <CardTitle className="text-3xl font-bold text-gray-900 dark:text-white">Privacy Policy</CardTitle>
-            <p className="text-gray-600 dark:text-gray-300 mt-2">TCS Tracking - TCS Express App</p>
-            <p className="text-sm text-gray-500 dark:text-gray-400">Effective Date: August 29, 2025</p>
+            <p className="text-gray-600 dark:text-gray-300 mt-2">TCS Tracking - TCS Express App (com.nuc.tcs)</p>
+            <p className="text-sm text-gray-500 dark:text-gray-400">Effective Date: December 17, 2026</p>
           </CardHeader>
           <CardContent className="prose prose-gray dark:prose-invert max-w-none">
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              This privacy policy applies to the TCS Tracking - TCS Express app (hereby referred to as "Application") for
-              mobile devices that was created by Youth Empowerment Center (hereby referred to as "Service Provider") as
-              a Free service. This service is intended for use "AS IS".
+              This privacy policy applies to the TCS Tracking - TCS Express app (the &quot;Application&quot;) for mobile
+              devices, created by Youth Empowerment Centre (the &quot;Service Provider&quot;) as a free, ad-supported
+              service. The Application is an independent, third-party application. It is not affiliated with, endorsed
+              by, sponsored by, or authorised by TCS or any other courier or tracking company, and no official
+              relationship exists between the Service Provider and TCS. All company names and trademarks belong to
+              their respective owners.
             </p>
 
             <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">
-              Information Collection and Use
+              Your Tracking (CN) Number
             </h2>
-            <p className="text-gray-700 dark:text-gray-300 mb-4">
-              The Application collects information when you download and use it. This information may include
-              information such as:
-            </p>
-            <ul className="list-disc pl-6 text-gray-700 dark:text-gray-300 mb-6">
-              <li>Your device's Internet Protocol address (e.g. IP address)</li>
-              <li>
-                The pages of the Application that you visit, the time and date of your visit, the time spent on those
-                pages
-              </li>
-              <li>The time spent on the Application</li>
-              <li>The operating system you use on your mobile device</li>
-            </ul>
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              The Application does not gather precise information about the location of your mobile device.
-            </p>
-            <p className="text-gray-700 dark:text-gray-300 mb-6">
-              The Service Provider may use the information you provided to contact you from time to time to provide you
-              with important information, required notices and marketing promotions.
-            </p>
-            <p className="text-gray-700 dark:text-gray-300 mb-6">
-              For a better experience, while using the Application, the Service Provider may require you to provide us
-              with certain personally identifiable information. The information that the Service Provider request will
-              be retained by them and used as described in this privacy policy.
+              Your tracking numbers remain yours. The Service Provider never sees anyone&apos;s tracking number: we do
+              not collect, receive, store on our servers, sell, or share your tracking numbers, and the Application
+              contains no analytics or tracking hooks of our own for that purpose. When you tap &quot;Track&quot;, the
+              Application sends only the CN (tracking) number you entered, directly from your device over an encrypted
+              (HTTPS) connection to TCS&apos;s official, publicly available tracking source, and shows the response in
+              the Application&apos;s own screens. That transmission is solely to fetch your parcel status (app
+              functionality). Details are fetched fresh each time and are not kept after you leave the details screen.
+              Saved parcels, tracking history, settings and your consent record are stored only on your device, in
+              private app storage, and are not backed up to the cloud by the Application.
             </p>
 
-            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Third Party Access</h2>
-            <p className="text-gray-700 dark:text-gray-300 mb-4">
-              Only aggregated, anonymized data is periodically transmitted to external services to aid the Service
-              Provider in improving the Application and their service. The Service Provider may share your information
-              with third parties in the ways that are described in this privacy statement.
-            </p>
-            <p className="text-gray-700 dark:text-gray-300 mb-4">
-              Please note that the Application utilizes third-party services that have their own Privacy Policy about
-              handling data. Below are the links to the Privacy Policy of the third-party service providers used by the
-              Application:
-            </p>
-            <ul className="list-disc pl-6 text-gray-700 dark:text-gray-300 mb-6">
-              <li>
-                <Link
-                  href="https://policies.google.com/privacy"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
-                >
-                  Google Play Services
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="https://support.google.com/admob/answer/6128543"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
-                >
-                  AdMob
-                </Link>
-              </li>
-            </ul>
+            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">
+              Advertising (Google AdMob)
+            </h2>
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              The Service Provider may disclose User Provided and Automatically Collected Information:
-            </p>
-            <ul className="list-disc pl-6 text-gray-700 dark:text-gray-300 mb-6">
-              <li>as required by law, such as to comply with a subpoena, or similar legal process;</li>
-              <li>
-                when they believe in good faith that disclosure is necessary to protect their rights, protect your
-                safety or the safety of others, investigate fraud, or respond to a government request;
-              </li>
-              <li>
-                with their trusted services providers who work on their behalf, do not have an independent use of the
-                information we disclose to them, and have agreed to adhere to the rules set forth in this privacy
-                statement.
-              </li>
-            </ul>
-
-            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Opt-Out Rights</h2>
-            <p className="text-gray-700 dark:text-gray-300 mb-6">
-              You can stop all collection of information by the Application easily by uninstalling it. You may use the
-              standard uninstall processes as may be available as part of your mobile device or via the mobile
-              application marketplace or network.
+              The Application is free to use and is supported by advertising through Google AdMob. To serve, measure
+              and improve advertisements and to prevent fraud, Google and its advertising partners may collect and use
+              your device&apos;s advertising ID and related device information (such as device model, operating
+              system, IP address and ad interaction data), as described in Google&apos;s Privacy Policy
+              (https://policies.google.com/privacy) and in how Google uses information from apps that use its services
+              (https://policies.google.com/technologies/partner-sites). This data is shared with Google and its ad
+              partners for advertising and fraud-prevention purposes. Where the law requires it, for example in
+              Europe, Google presents its own advertising-consent (UMP) form before personalised advertisements are
+              shown, and your choices there are respected; you can revisit those choices from the ad privacy options
+              in the Application where required. You can also limit ad personalisation or reset your advertising ID at
+              any time in your phone&apos;s settings (on Android: Settings → Privacy → Ads). The Service Provider does
+              not receive your personal information from Google.
             </p>
 
-            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Data Retention Policy</h2>
+            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">
+              Optional Subscriptions (Google Play Billing)
+            </h2>
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              The Service Provider will retain User Provided data for as long as you use the Application and for a
-              reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the
-              Application, please contact them at nayem121@programmer.com and they will respond in a reasonable time.
+              Optional &quot;Remove Ads&quot; subscriptions (monthly or yearly) are offered through Google Play Billing.
+              The exact price, in your local currency including any applicable taxes, is shown by Google Play before
+              you confirm a purchase, and that Google Play price is the price that applies. Subscriptions renew
+              automatically unless cancelled, may be cancelled at any time through your Google Play subscriptions, and
+              access normally continues until the end of the paid period. Purchases, payment details and purchase
+              history are handled by Google Play; the Application only checks your subscription state through Google
+              Play and caches the entitlement on your device. The Service Provider never receives or stores your card
+              or payment details. The Application remains fully usable without any purchase, and tracking is always
+              free — we never ask for a card, payment credentials, passwords or personal details to display tracking
+              details. If an advertisement ever asks for those, it is a scam: close it, report it using the
+              advertisement&apos;s information icon, and email us so we can investigate and block it.
+            </p>
+
+            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">
+              Accounts, Permissions and Other Data
+            </h2>
+            <p className="text-gray-700 dark:text-gray-300 mb-6">
+              The Application has no accounts, no sign-up and no login, so there is no account data and no
+              account-deletion process. It does not collect your name, email address, contacts, photos, precise
+              location, microphone or files, and it does not request location, contacts, camera, storage or SMS
+              permissions. It uses an internet connection to fetch tracking details and to load advertisements, and
+              the advertising ID permission described above. If you choose to call or message a courier from within
+              the Application, that action is handed to your phone&apos;s own dialler or messaging app.
+            </p>
+
+            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">
+              Data Retention and Deletion
+            </h2>
+            <p className="text-gray-700 dark:text-gray-300 mb-6">
+              Because the Service Provider does not collect or store your data on any server, there is nothing for us
+              to retain or delete on our side. Data stored on your device (saved parcels, tracking history, settings
+              and consent record) stays until you delete it: you can delete saved parcels and history inside the
+              Application, withdraw your consent from the &quot;More&quot; section, clear the Application&apos;s
+              storage in your phone&apos;s settings, or uninstall the Application, which removes its on-device data.
+              Advertising data collected by Google is retained and deleted under Google&apos;s own policies; you can
+              manage it through your Google account and your phone&apos;s ad settings. Subscription records are held
+              by Google Play under Google&apos;s policies.
             </p>
 
             <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Children</h2>
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              The Service Provider does not use the Application to knowingly solicit data from or market to children
-              under the age of 13.
-            </p>
-            <p className="text-gray-700 dark:text-gray-300 mb-6">
-              The Application does not address anyone under the age of 13. The Service Provider does not knowingly
-              collect personally identifiable information from children under 13 years of age. In the case the Service
-              Provider discover that a child under 13 has provided personal information, the Service Provider will
-              immediately delete this from their servers. If you are a parent or guardian and you are aware that your
-              child has provided us with personal information, please contact the Service Provider
-              (nayem121@programmer.com) so that they will be able to take the necessary actions.
+              The Application is a general-purpose parcel-tracking utility and is not directed at children. The Service
+              Provider does not knowingly collect personal information from children — the Application does not collect
+              personal information from anyone. If you believe a child has provided personal information through a
+              third-party service used by the Application, please contact us at nayem121@programmer.net.
             </p>
 
             <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Security</h2>
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              The Service Provider is concerned about safeguarding the confidentiality of your information. The Service
-              Provider provides physical, electronic, and procedural safeguards to protect information the Service
-              Provider processes and maintains.
+              All network communication by the Application uses encrypted HTTPS connections. On-device data is kept in
+              the Application&apos;s private storage and is excluded from cloud backup. Please do not send card
+              details, passwords or other sensitive personal information to us by email.
             </p>
 
             <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Changes</h2>
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you
-              of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to
-              consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
-            </p>
-
-            <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Your Consent</h2>
-            <p className="text-gray-700 dark:text-gray-300 mb-6">
-              By using the Application, you are consenting to the processing of your information as set forth in this
-              Privacy Policy now and as amended by us.
+              This Privacy Policy may be updated from time to time. Any change will be published on this page with a
+              new effective date, and material changes will also be reflected in the Application&apos;s in-app Terms,
+              Privacy &amp; Consent. You are advised to consult this page regularly.
             </p>
 
             <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">Contact Us</h2>
             <p className="text-gray-700 dark:text-gray-300 mb-6">
-              If you have any questions regarding privacy while using the Application, or have questions about the
-              practices, please contact the Service Provider via email at{" "}
-              <Link
-                href="mailto:nayem121@programmer.com"
-                className="text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
-              >
-                nayem121@programmer.com
-              </Link>
+              If you have any questions regarding privacy while using the Application, or to report a suspicious
+              advertisement, please contact Youth Empowerment Centre via email at{" "}
+              <a href="mailto:nayem121@programmer.net" className="text-blue-600 hover:underline">
+                nayem121@programmer.net
+              </a>
+              . For delivery or shipment matters, please contact TCS directly through its official channels.
             </p>
           </CardContent>
         </Card>
